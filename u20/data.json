@@ -6,7 +6,7 @@
   "csvUrl": "https://raw.githubusercontent.com/SollentunaHC/matchskarm/main/Spelschema_2627.csv",
   "configurationSource": "https://raw.githubusercontent.com/SollentunaHC/matchskarm/main/nyindex_tizen.html",
   "workerUrl": "https://sollentuna-hockey-live.gunnar-127.workers.dev/live?match=",
-  "scheduleCheckedAt": "2026-12-11T18:50:29.638136+01:00",
+  "scheduleCheckedAt": "2026-12-11T18:55:25.064707+01:00",
   "games": [
     {
       "date": "2026-09-12",
@@ -2459,7 +2459,7 @@
         },
         "source": "https://stats.swehockey.se/Game/LineUps/1111222"
       },
-      "checkedAt": "2026-12-11T18:50:29.638136+01:00",
+      "checkedAt": "2026-12-11T18:55:25.064707+01:00",
       "status": "published",
       "lineupChecks": {
         "97032108|2026-12-11T19:40:00+01:00|lineup|2026-12-11T18:45:00+01:00": {
@@ -2472,6 +2472,12 @@
           "key": "97032108|2026-12-11T19:40:00+01:00|lineup|2026-12-11T18:50:00+01:00",
           "scheduledAt": "2026-12-11T18:50:00+01:00",
           "checkedAt": "2026-12-11T18:50:29.638136+01:00",
+          "result": "published"
+        },
+        "97032108|2026-12-11T19:40:00+01:00|lineup|2026-12-11T18:55:00+01:00": {
+          "key": "97032108|2026-12-11T19:40:00+01:00|lineup|2026-12-11T18:55:00+01:00",
+          "scheduledAt": "2026-12-11T18:55:00+01:00",
+          "checkedAt": "2026-12-11T18:55:25.064707+01:00",
           "result": "published"
         }
       }
