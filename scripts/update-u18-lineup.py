@@ -58,7 +58,7 @@ def parse_csv(content):
     games = []
     for values in data_rows:
         row = {key: (values[i] if i < len(values) else '').strip() for i, key in enumerate(headers)}
-        if not re.search(r'u18h?\s*allettan.*ostra|u18h?\s*allettan.*östra', row['Serie'], re.I) or TEAM not in (row['Hemma'], row['Borta']):
+        if not re.search(r'u18(?:h|\s+herr)?\s+allettan.*(?:ostra|östra)', row['Serie'], re.I) or TEAM not in (row['Hemma'], row['Borta']):
             continue
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', row['Speldatum']) or not re.fullmatch(r'\d{2}:\d{2}', row['Tid']):
             raise ValueError('Invalid date or time in U18 Allettan CSV row')
