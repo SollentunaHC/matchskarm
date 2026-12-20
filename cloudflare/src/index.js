@@ -443,7 +443,7 @@ export default {
 
     const url = new URL(request.url);
     if (url.pathname === "/" || url.pathname === "/health") {
-      return json({ ok: true, service: "Sollentuna Hockey live-resultat", version: "1.18" });
+      return json({ ok: true, service: "Sollentuna Hockey live-resultat", version: "1.20" });
     }
 
     if (url.pathname === "/check") {
