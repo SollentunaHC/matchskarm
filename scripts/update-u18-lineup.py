@@ -17,7 +17,12 @@ from match_times import due_checkpoint, daily_schedule_due, merge_schedule
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'u18/data.json'
 BASE = 'https://stats.swehockey.se'
-SCHEDULE = BASE + '/ScheduleAndResults/Schedule/21274'
+SERIES_IDS = {'old': '21274', 'continuation': '22542'}
+SCHEDULE = BASE + '/ScheduleAndResults/Schedule/22542'
+
+
+def series_id(game):
+    return SERIES_IDS['continuation' if 'fortsättning' in game.get('competition', '').casefold() else 'old']
 SCREEN_URL = 'https://raw.githubusercontent.com/SollentunaHC/matchskarm/main/nyindex_tizen.html'
 TEAM = 'Sollentuna HC'
 
@@ -116,7 +121,8 @@ def resolve_worker_game_id(game, config):
 
 
 def resolve_schedule_game_id(game):
-    markup = download(SCHEDULE)
+    group_id = series_id(game)
+    markup = download(BASE + '/ScheduleAndResults/Schedule/' + group_id)
     for row in re.findall(r'<tr\b[^>]*>(.*?)</tr>', markup, re.S | re.I):
         if not re.search(r'title=["\']' + re.escape(game['matchNumber']) + r'["\']', row):
             continue
@@ -127,19 +133,25 @@ def resolve_schedule_game_id(game):
             return ids.pop()
     # Unplayed games may only have their GameID on today's Live page.
     if game['date'] == datetime.now(ZoneInfo('Europe/Stockholm')).date().isoformat():
-        live = download(BASE + '/ScheduleAndResults/Live/21274')
+        live = download(BASE + '/ScheduleAndResults/Live/' + group_id)
         if not re.search(r'Last update:.*?' + re.escape(game['date']), text(live)):
             raise MatchUnavailable('Live page is not dated for this match')
-        pattern = (re.escape(game['home']) + r'.{0,1000}?/Game/Events/(\d+)'
-                   + r'.{0,500}?' + re.escape(game['time'])
-                   + r'.{0,500}?' + re.escape(game['away']))
-        ids = set(re.findall(pattern, html.unescape(live), re.S))
+        # A match in progress no longer displays the scheduled time. Restrict
+        # matching to one live card and verify the full identity on LineUps.
+        ids = set()
+        for block in live.split('<div class="row d-flex d-sm-none">')[1:]:
+            label = text(block).casefold()
+            home, away = game['home'].casefold(), game['away'].casefold()
+            if home in label and away in label and label.index(home) < label.index(away):
+                ids.update(re.findall(r'/Game/Events/(\d+)', block, re.I))
         if len(ids) == 1:
             return ids.pop()
     raise MatchUnavailable('Match-ID är ännu inte tillgängligt i Swehockeys spelschema eller Live.')
 
 
 def resolve_game_id(game, config):
+    if game.get('gameId'):
+        return game['gameId']
     try:
         return resolve_worker_game_id(game, config)
     except Exception as worker_error:
@@ -260,7 +272,13 @@ def build(force=False):
                     continue
                 game['gameId'] = resolve_game_id(game, config)
                 game.pop('resolutionMessage', None)
-                roster = parse_lineup(download(BASE + '/Game/LineUps/' + game['gameId']))
+                markup = download(BASE + '/Game/LineUps/' + game['gameId'])
+                headings = [text(h) for h in re.findall(r'<h[23]\b[^>]*>(.*?)</h[23]>', markup, re.S | re.I)]
+                expected = game['home'] + ' - ' + game['away']
+                if expected.casefold() not in [h.casefold() for h in headings] or game['date'] + ' ' + game['time'] not in headings:
+                    game['gameId'] = None
+                    raise MatchUnavailable('Matchidentiteten på LineUps stämmer inte med spelschemat')
+                roster = parse_lineup(markup)
                 game['checkedAt'] = now.isoformat()
                 if roster:
                     roster['source'] += game['gameId']
@@ -291,7 +309,7 @@ def build(force=False):
         demo_game['lineup']['source'] += demo_game['gameId']
         demo_game.update(status='published', checkedAt=now.isoformat())
         demo = demo_game
-    payload = {'team': TEAM, 'competition': 'U18H Allettan Östra', 'season': '2026–2027',
+    payload = {'team': TEAM, 'competition': 'U18 Herr Allettan Östra Fortsättning', 'season': '2026–2027',
                'scheduleUrl': SCHEDULE, 'csvUrl': config['csv'], 'configurationSource': SCREEN_URL,
                'workerUrl': config['live'], 'scheduleCheckedAt': now.isoformat(),
                'games': home_games, 'demo': demo, 'errors': errors,

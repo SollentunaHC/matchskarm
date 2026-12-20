@@ -18,8 +18,8 @@ PROFILES = ROOT / 'u18/spelarprofiler.json'
 SEASON = '2026-2027'
 PREVIOUS = '2025-2026'
 BASE = 'https://stats.swehockey.se'
-STATS_URL = BASE + '/Teams/Info/PlayersByTeam/21274'
-ROSTER_URL = BASE + '/Teams/Info/TeamRoster/21274'
+STATS_URL = BASE + '/Teams/Info/PlayersByTeam/22542'
+ROSTER_URL = BASE + '/Teams/Info/TeamRoster/22542'
 TEAM = 'Sollentuna HC'
 
 
@@ -64,7 +64,7 @@ def download(url):
 def team_rows(markup, anchor):
     if not re.search(r'<option[^>]*selected[^>]*>\s*2026-27\s*</option>', markup):
         raise ValueError('Swehockey season is not 2026-27')
-    if 'U18H Allettan Östra' not in text(markup):
+    if 'U18 Herr Allettan Östra Fortsättning' not in text(markup):
         raise ValueError('Wrong Swehockey competition')
     match = re.search(r'<a\b[^>]*id="' + re.escape(anchor) + r'"[^>]*>', markup)
     if not match:

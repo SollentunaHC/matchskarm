@@ -69,3 +69,9 @@ test('public interface cannot initiate dispatch',async()=>{
  assert.equal((await worker.fetch(new Request('https://worker/tick'),{})).status,404);
  await assert.rejects(dispatch({},[]),/Missing GITHUB_TOKEN/);
 });
+
+test('U18 Herr Allettan Östra Fortsättning triggers all eleven lineup checkpoints',()=>{
+ const [game]=parseCSV(csv.replace('U18H Allettan Östra [95752]','U18 Herr Allettan Östra Fortsättning [95777]'));
+ assert.equal(game.team,'U18');
+ for(let m=55;m>=5;m-=5)assert.equal(dueEvents([game],game.start-m*60000,done).filter(x=>x.kind==='lineup').length,1);
+});

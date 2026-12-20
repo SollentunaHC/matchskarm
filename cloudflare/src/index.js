@@ -19,6 +19,7 @@ const EXTRA_LIVE_GROUP_IDS = [
   "21458", /* U15P Röd grupp 1, Stockholms Ishockeyförbund */
   "21451", /* U16P Blå grupp 2, Stockholms Ishockeyförbund */
   "21274", /* U18H Allettan Östra */
+  "22542", /* U18 Herr Allettan Östra Fortsättning */
   "21043", /* Hockeyettan Norra */
   "21697", /* DamTvåan Östra */
 ];
@@ -39,6 +40,7 @@ const SERIES_LIVE_GROUP_IDS = {
   "u15p röd grupp 1": "21458",
   "u16p blå grupp 2": "21451",
   "u18h allettan östra": "21274",
+  "u18 herr allettan östra fortsättning": "22542",
   "hockeyettan norra": "21043",
   "damtvåan östra": "21697",
 };

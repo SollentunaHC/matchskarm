@@ -36,7 +36,7 @@ export function parseCSV(source) {
     const r=Object.fromEntries(headers.map((h,i)=>[h,(values[i]||'').trim()]));
     if(r.Hemma!=='Sollentuna HC'&&r.Borta!=='Sollentuna HC')continue;
     const series=r.Serie.toLowerCase();
-    const team=/hockeyettan.*norra/.test(series)?'A':/u20.*nationell.*norra/.test(series)?'U20':/u18h?\s*allettan.*östra/.test(series)?'U18':null;
+    const team=/hockeyettan.*norra/.test(series)?'A':/u20.*nationell.*norra/.test(series)?'U20':/u18(?:h|\s+herr)?\s+allettan.*(?:östra|ostra)/.test(series)?'U18':null;
     if(!team)continue;
     if(!/^\d{4}-\d{2}-\d{2}$/.test(r.Speldatum)||!/^\d{2}:\d{2}$/.test(r.Tid)||!/^\d+$/.test(r.Matchnr))throw new Error('Invalid match identity or time');
     if(ids.has(r.Matchnr))throw new Error('Duplicate match number');ids.add(r.Matchnr);
