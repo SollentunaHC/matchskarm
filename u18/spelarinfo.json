@@ -6,15 +6,15 @@
       "number": "25",
       "position": "LD",
       "stats": {
-        "GP": 15,
-        "G": 3,
-        "A": 3,
-        "TP": 6
+        "GP": 1,
+        "G": 0,
+        "A": 1,
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-01-19",
       "birthYear": 2009,
       "youthTeam": null,
@@ -24,12 +24,36 @@
         "Pyry U20",
         "Tappara U18 Akatemia"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1114494/albert-ohman",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
+    },
+    {
+      "name": "Aliaksandr Viachorka",
+      "nameKey": "aliaksandr viachorka",
+      "number": "19",
+      "position": "LW",
+      "stats": {
+        "GP": null,
+        "G": null,
+        "A": null,
+        "TP": null
+      },
+      "goalieStats": null,
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "dateOfBirth": "2011-04-10",
+      "birthYear": 2011,
+      "youthTeam": null,
+      "previousSeason": "2025-2026",
+      "previousTeams": [],
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
+      "profileSourceLabel": "Swehockey",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00"
     },
     {
       "name": "Anton Persson",
@@ -37,15 +61,15 @@
       "number": "10",
       "position": "LW",
       "stats": {
-        "GP": 14,
-        "G": 3,
-        "A": 9,
-        "TP": 12
+        "GP": 1,
+        "G": 0,
+        "A": 0,
+        "TP": 0
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-04-21",
       "birthYear": 2009,
       "youthTeam": "IK Waxholm",
@@ -54,9 +78,9 @@
         "Sollentuna HC U18",
         "Norrtälje IK U18"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1029080/anton-persson",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -67,15 +91,15 @@
       "number": "16",
       "position": "RW",
       "stats": {
-        "GP": 17,
-        "G": 7,
-        "A": 7,
-        "TP": 14
+        "GP": null,
+        "G": null,
+        "A": null,
+        "TP": null
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2010-03-29",
       "birthYear": 2010,
       "youthTeam": "Sollentuna HC",
@@ -83,9 +107,9 @@
       "previousTeams": [
         "Sollentuna HC U16"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1144668/axel-clerkestam",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -96,15 +120,15 @@
       "number": "28",
       "position": "LW",
       "stats": {
-        "GP": 18,
-        "G": 2,
-        "A": 3,
-        "TP": 5
+        "GP": 1,
+        "G": 0,
+        "A": 0,
+        "TP": 0
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-07-17",
       "birthYear": 2009,
       "youthTeam": "Sundbybergs IK",
@@ -113,9 +137,9 @@
         "SDE HF U18",
         "SDE HF U20"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1125761/bruno-sandberg",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -126,15 +150,15 @@
       "number": "18",
       "position": "LW",
       "stats": {
-        "GP": 18,
-        "G": 6,
-        "A": 7,
-        "TP": 13
+        "GP": 1,
+        "G": 0,
+        "A": 0,
+        "TP": 0
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-06-12",
       "birthYear": 2009,
       "youthTeam": "Sollentuna HC",
@@ -142,9 +166,9 @@
       "previousTeams": [
         "Sollentuna HC U18"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1101414/caspian-ronquist",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -155,23 +179,23 @@
       "number": "4",
       "position": "LW",
       "stats": {
-        "GP": 3,
+        "GP": 1,
         "G": 0,
         "A": 0,
         "TP": 0
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2011-06-23",
       "birthYear": 2011,
       "youthTeam": "Sundbybergs IK",
       "previousSeason": "2025-2026",
       "previousTeams": [],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1288635/dexter-wilander",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "no_history"
@@ -182,15 +206,15 @@
       "number": "7",
       "position": "LW",
       "stats": {
-        "GP": 18,
-        "G": 3,
-        "A": 4,
-        "TP": 7
+        "GP": 1,
+        "G": 0,
+        "A": 1,
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2010-04-29",
       "birthYear": 2010,
       "youthTeam": "Sollentuna HC",
@@ -198,9 +222,9 @@
       "previousTeams": [
         "Sollentuna HC U16"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1132216/edvin-fennrup",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -211,20 +235,20 @@
       "number": "1",
       "position": "GK",
       "stats": {
-        "GP": 10,
+        "GP": 1,
         "G": 0,
         "A": 0,
         "TP": 0
       },
       "goalieStats": {
-        "GP": 10,
-        "SVP": 91.09,
-        "GAA": 2.69,
+        "GP": 1,
+        "SVP": 89.66,
+        "GAA": 3.0,
         "SO": 0
       },
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2010-05-11",
       "birthYear": 2010,
       "youthTeam": null,
@@ -233,12 +257,36 @@
         "Ilves U16",
         "Ilves U16 Akatemia"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1171975/elja-kurtti",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
+    },
+    {
+      "name": "Elvin Porshage",
+      "nameKey": "elvin porshage",
+      "number": "5",
+      "position": "LW",
+      "stats": {
+        "GP": 1,
+        "G": 2,
+        "A": 0,
+        "TP": 2
+      },
+      "goalieStats": null,
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "dateOfBirth": "2011-07-03",
+      "birthYear": 2011,
+      "youthTeam": "Bålsta HC",
+      "previousSeason": "2025-2026",
+      "previousTeams": [],
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
+      "profileSourceLabel": "Swehockey",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00"
     },
     {
       "name": "Erik Thulin",
@@ -246,15 +294,15 @@
       "number": "27",
       "position": "LW",
       "stats": {
-        "GP": 17,
-        "G": 6,
-        "A": 4,
-        "TP": 10
+        "GP": 1,
+        "G": 1,
+        "A": 0,
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-06-17",
       "birthYear": 2009,
       "youthTeam": "SDE HF",
@@ -262,9 +310,9 @@
       "previousTeams": [
         "SDE HF U18"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1103566/erik-thulin",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -275,15 +323,15 @@
       "number": "14",
       "position": "LW",
       "stats": {
-        "GP": 14,
-        "G": 0,
-        "A": 1,
-        "TP": 1
+        "GP": null,
+        "G": null,
+        "A": null,
+        "TP": null
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-01-03",
       "birthYear": 2009,
       "youthTeam": "Sollentuna HC",
@@ -292,9 +340,9 @@
         "Sollentuna HC U18",
         "Järfälla HC U18"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1032557/hannes-lejelov",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -305,15 +353,15 @@
       "number": "20",
       "position": "CE",
       "stats": {
-        "GP": 17,
-        "G": 5,
-        "A": 7,
-        "TP": 12
+        "GP": 1,
+        "G": 0,
+        "A": 1,
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2010-05-24",
       "birthYear": 2010,
       "youthTeam": "AIK",
@@ -321,9 +369,9 @@
       "previousTeams": [
         "AIK U16"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1196158/hugo-dahlberg",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -334,15 +382,15 @@
       "number": "12",
       "position": "LW",
       "stats": {
-        "GP": 18,
-        "G": 2,
-        "A": 5,
-        "TP": 7
+        "GP": 1,
+        "G": 0,
+        "A": 1,
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-01-09",
       "birthYear": 2009,
       "youthTeam": "Vallentuna Hockey",
@@ -351,9 +399,9 @@
         "Vallentuna Hockey U18",
         "Vallentuna Hockey U20"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1014040/isac-mattsson",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -364,23 +412,23 @@
       "number": "29",
       "position": "LD",
       "stats": {
-        "GP": 9,
+        "GP": 1,
         "G": 0,
-        "A": 0,
-        "TP": 0
+        "A": 1,
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-01-29",
       "birthYear": 2009,
       "youthTeam": "Väsby IK HK",
       "previousSeason": "2025-2026",
       "previousTeams": [],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00"
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00"
     },
     {
       "name": "Karol Kalata",
@@ -388,15 +436,15 @@
       "number": "9",
       "position": "RW",
       "stats": {
-        "GP": 14,
-        "G": 10,
-        "A": 2,
-        "TP": 12
+        "GP": 1,
+        "G": 1,
+        "A": 1,
+        "TP": 2
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-02-10",
       "birthYear": 2009,
       "youthTeam": null,
@@ -404,9 +452,9 @@
       "previousTeams": [
         "HC Olomouc U17"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/989076/karol-kalata",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -417,15 +465,15 @@
       "number": "15",
       "position": "RD",
       "stats": {
-        "GP": 10,
-        "G": 0,
-        "A": 0,
-        "TP": 0
+        "GP": null,
+        "G": null,
+        "A": null,
+        "TP": null
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2011-04-12",
       "birthYear": 2011,
       "youthTeam": "Sollentuna HC",
@@ -433,9 +481,9 @@
       "previousTeams": [
         "Sollentuna HC U16"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1262147/leo-lindqvist",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -446,15 +494,15 @@
       "number": "17",
       "position": "RD",
       "stats": {
-        "GP": 18,
-        "G": 3,
-        "A": 11,
-        "TP": 14
+        "GP": 1,
+        "G": 0,
+        "A": 0,
+        "TP": 0
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-03-26",
       "birthYear": 2009,
       "youthTeam": "Väsby IK HK",
@@ -463,9 +511,9 @@
         "Vallentuna Hockey U18",
         "Vallentuna Hockey U20"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1016265/levi-sjostrom",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -476,15 +524,15 @@
       "number": "21",
       "position": "CE",
       "stats": {
-        "GP": null,
-        "G": null,
-        "A": null,
-        "TP": null
+        "GP": 1,
+        "G": 0,
+        "A": 1,
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2011-02-26",
       "birthYear": 2011,
       "youthTeam": "Sollentuna HC",
@@ -492,9 +540,9 @@
       "previousTeams": [
         "Sollentuna HC U16"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1214274/lias-mannerhill",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -505,28 +553,23 @@
       "number": "30",
       "position": "GK",
       "stats": {
-        "GP": 2,
-        "G": 0,
-        "A": 0,
-        "TP": 0
+        "GP": null,
+        "G": null,
+        "A": null,
+        "TP": null
       },
-      "goalieStats": {
-        "GP": 2,
-        "SVP": 91.07,
-        "GAA": 2.4,
-        "SO": 0
-      },
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "goalieStats": null,
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-10-24",
       "birthYear": 2009,
       "youthTeam": "IFK Täby HC",
       "previousSeason": "2025-2026",
       "previousTeams": [],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00"
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00"
     },
     {
       "name": "Loui Paulsson",
@@ -534,15 +577,15 @@
       "number": "23",
       "position": "CE",
       "stats": {
-        "GP": 16,
-        "G": 11,
-        "A": 5,
-        "TP": 16
+        "GP": 1,
+        "G": 1,
+        "A": 0,
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2010-01-02",
       "birthYear": 2010,
       "youthTeam": "Väsby IK HK",
@@ -552,39 +595,10 @@
         "Väsby IK U20",
         "Väsby IK"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1089919/loui-paulsson",
-      "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
-      "historyStatus": "verified"
-    },
-    {
-      "name": "Melker Ahnsjö",
-      "nameKey": "melker ahnsjo",
-      "number": "19",
-      "position": "CE",
-      "stats": {
-        "GP": 18,
-        "G": 4,
-        "A": 13,
-        "TP": 17
-      },
-      "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "dateOfBirth": "2010-06-25",
-      "birthYear": 2010,
-      "youthTeam": "Väsby IK HK",
-      "previousSeason": "2025-2026",
-      "previousTeams": [
-        "Sollentuna HC U16"
-      ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
-      "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
-      "historySource": "https://www.eliteprospects.com/player/1214269/melker-ahnsjo",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
     },
@@ -594,15 +608,15 @@
       "number": "8",
       "position": "RD",
       "stats": {
-        "GP": 1,
-        "G": 0,
-        "A": 0,
-        "TP": 0
+        "GP": null,
+        "G": null,
+        "A": null,
+        "TP": null
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2011-05-08",
       "birthYear": 2011,
       "youthTeam": "Sollentuna HC",
@@ -610,9 +624,9 @@
       "previousTeams": [
         "Sollentuna HC U16"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1214270/morgan-hagbard",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -623,15 +637,15 @@
       "number": "6",
       "position": "LD",
       "stats": {
-        "GP": 17,
+        "GP": 1,
         "G": 0,
-        "A": 2,
-        "TP": 2
+        "A": 0,
+        "TP": 0
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2010-06-23",
       "birthYear": 2010,
       "youthTeam": "IFK Österåker Hockey",
@@ -640,9 +654,9 @@
         "IFK Österåker U16",
         "IFK Österåker U18"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1101405/nils-jaderlund",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -653,15 +667,15 @@
       "number": "11",
       "position": "CE",
       "stats": {
-        "GP": 17,
-        "G": 4,
-        "A": 8,
-        "TP": 12
+        "GP": 1,
+        "G": 1,
+        "A": 0,
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-08-14",
       "birthYear": 2009,
       "youthTeam": "Sollentuna HC",
@@ -669,9 +683,9 @@
       "previousTeams": [
         "Sollentuna HC U18"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1014624/noah-lindqvist",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -682,23 +696,23 @@
       "number": "26",
       "position": "LD",
       "stats": {
-        "GP": 1,
-        "G": 0,
-        "A": 0,
-        "TP": 0
+        "GP": null,
+        "G": null,
+        "A": null,
+        "TP": null
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2011-01-14",
       "birthYear": 2011,
       "youthTeam": "Sollentuna HC",
       "previousSeason": "2025-2026",
       "previousTeams": [],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00"
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00"
     },
     {
       "name": "Oskar Gillberg",
@@ -706,15 +720,15 @@
       "number": "3",
       "position": "LD",
       "stats": {
-        "GP": 16,
-        "G": 0,
-        "A": 6,
-        "TP": 6
+        "GP": null,
+        "G": null,
+        "A": null,
+        "TP": null
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2010-07-12",
       "birthYear": 2010,
       "youthTeam": "Sollentuna HC",
@@ -722,9 +736,9 @@
       "previousTeams": [
         "Sollentuna HC U16"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1132217/oskar-gillberg",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -735,15 +749,15 @@
       "number": "24",
       "position": "RD",
       "stats": {
-        "GP": 15,
-        "G": 4,
-        "A": 5,
-        "TP": 9
+        "GP": 1,
+        "G": 0,
+        "A": 0,
+        "TP": 0
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-06-26",
       "birthYear": 2009,
       "youthTeam": null,
@@ -753,9 +767,9 @@
         "Lidingö Vikings U18",
         "Lidingö Vikings U20"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/935487/peter-srobar",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -766,53 +780,23 @@
       "number": "2",
       "position": "RD",
       "stats": {
-        "GP": 2,
-        "G": 1,
+        "GP": 1,
+        "G": 0,
         "A": 1,
-        "TP": 2
+        "TP": 1
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2011-08-21",
       "birthYear": 2011,
       "youthTeam": "IFK Täby HC",
       "previousSeason": "2025-2026",
       "previousTeams": [],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00"
-    },
-    {
-      "name": "Robin** Rondal",
-      "nameKey": "robin rondal",
-      "number": "23",
-      "position": "RW",
-      "stats": {
-        "GP": 4,
-        "G": 0,
-        "A": 0,
-        "TP": 0
-      },
-      "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "dateOfBirth": "2010-04-11",
-      "birthYear": 2010,
-      "youthTeam": null,
-      "previousSeason": "2025-2026",
-      "previousTeams": [
-        "Sollentuna HC U16",
-        "Sollentuna HC U18"
-      ],
-      "source": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
-      "historySource": "https://www.eliteprospects.com/player/1214276/robin-rondal",
-      "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
-      "historyStatus": "verified"
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00"
     },
     {
       "name": "Stradlin Karlström Hernandez",
@@ -826,17 +810,17 @@
         "TP": null
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2010-05-11",
       "birthYear": 2010,
       "youthTeam": "AIK",
       "previousSeason": "2025-2026",
       "previousTeams": [],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1109180/stradlin-karlstrom",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "no_history"
@@ -847,20 +831,20 @@
       "number": "35",
       "position": "GK",
       "stats": {
-        "GP": 6,
+        "GP": 0,
         "G": 0,
         "A": 0,
         "TP": 0
       },
       "goalieStats": {
-        "GP": 6,
-        "SVP": 90.26,
-        "GAA": 2.49,
-        "SO": 1
+        "GP": 0,
+        "SVP": null,
+        "GAA": null,
+        "SO": 0
       },
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2009-08-23",
       "birthYear": 2009,
       "youthTeam": "Sollentuna HC",
@@ -869,9 +853,9 @@
         "Sollentuna HC U18",
         "Sollentuna HC U20"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1073316/theo-segerbrant",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -888,9 +872,9 @@
         "TP": null
       },
       "goalieStats": null,
-      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
-      "statsUpdatedAt": "2026-12-20T07:58:07.609719+00:00",
-      "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+      "statsSource": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
+      "statsUpdatedAt": "2026-12-20T13:34:46.527823+00:00",
+      "updatedAt": "2026-12-20T13:34:46.527823+00:00",
       "dateOfBirth": "2011-03-03",
       "birthYear": 2011,
       "youthTeam": "Sollentuna HC",
@@ -898,9 +882,9 @@
       "previousTeams": [
         "Sollentuna HC U16"
       ],
-      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/21274",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/22542",
       "profileSourceLabel": "Swehockey",
-      "profileCheckedAt": "2026-12-20T07:58:07.609719+00:00",
+      "profileCheckedAt": "2026-12-20T13:34:46.527823+00:00",
       "historySource": "https://www.eliteprospects.com/player/1222158/ville-augustsson",
       "historyCheckedAt": "2026-10-17T08:28:49.774319+00:00",
       "historyStatus": "verified"
@@ -909,9 +893,9 @@
   "team": "Sollentuna HC",
   "season": "2026-2027",
   "previousSeason": "2025-2026",
-  "attemptedAt": "2026-12-20T07:58:07.609719+00:00",
+  "attemptedAt": "2026-12-20T13:34:46.527823+00:00",
   "mode": "saved_profiles_swehockey",
-  "source": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/21274",
+  "source": "https://stats.swehockey.se/Teams/Info/PlayersByTeam/22542",
   "playerChecks": {
     "95752016|2026-10-08T19:10:00+02:00|players|2026-10-08T06:00:00+02:00": {
       "key": "95752016|2026-10-08T19:10:00+02:00|players|2026-10-08T06:00:00+02:00",
@@ -1344,14 +1328,20 @@
       "scheduledAt": "2026-12-20T06:00:00+01:00",
       "checkedAt": "2026-12-20T08:58:07.609719+01:00",
       "result": "updated"
+    },
+    "95777009|2026-12-20T14:15:00+01:00|players|2026-12-20T13:45:00+01:00": {
+      "key": "95777009|2026-12-20T14:15:00+01:00|players|2026-12-20T13:45:00+01:00",
+      "scheduledAt": "2026-12-20T13:45:00+01:00",
+      "checkedAt": "2026-12-20T14:34:46.527823+01:00",
+      "result": "updated"
     }
   },
   "status": "ready",
-  "updatedAt": "2026-12-20T07:58:07.609719+00:00",
+  "updatedAt": "2026-12-20T13:34:46.527823+00:00",
   "message": null,
   "profileDigest": "0954e9ccbd698ffd1f8cfa91b13b51a12b36a053285c947736c6e5eb11f3dcf4",
   "profileCount": 0,
-  "statisticsCount": 28,
+  "statisticsCount": 21,
   "historyWarnings": [
     "History roster: HTTP Error 403: Forbidden"
   ]
