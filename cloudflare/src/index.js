@@ -443,7 +443,7 @@ export default {
 
     const url = new URL(request.url);
     if (url.pathname === "/" || url.pathname === "/health") {
-      return json({ ok: true, service: "Sollentuna Hockey live-resultat", version: "1.17" });
+      return json({ ok: true, service: "Sollentuna Hockey live-resultat", version: "1.18" });
     }
 
     if (url.pathname === "/check") {
@@ -491,26 +491,58 @@ export default {
 
 function signageText(s) { return s.replace(/<[^>]*>/g, ' ').replace(/&#x([\da-f]+);/gi, (_, x) => String.fromCodePoint(parseInt(x, 16))).replace(/&#(\d+);/g, (_, x) => String.fromCodePoint(+x)).replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim(); }
 function today() { return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Stockholm", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); }
-function schedule(html, date) { if (!html.includes('Schedule and Results'))
-    throw Error('Spelschemat kunde inte läsas'); html = html.replace(/<td\b([^>]*?)\s*\/>/gi, '<td$1></td>'); let current = ''; const games = []; for (const row of html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+function schedule(html, date) {
+  if (!html.includes('Schedule and Results')) throw Error('Spelschemat kunde inte läsas');
+
+  /*
+    Swehockey använder både tomma td-element och celler med colspan. Antalet
+    celler varierar därför mellan färdigspelade och kommande matcher.
+    Hitta datum, tid, lag och resultat efter innehåll i stället för fasta index.
+  */
+  html = html.replace(/<td\b([^>]*?)\s*\/>/gi, '<td$1></td>');
+  let current = '';
+  const games = [];
+
+  for (const row of html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
     const cells = [...row[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(m => m[1]);
-    if (cells.length < 7)
-        continue;
-    const d = signageText(cells[0]).match(/\d{4}-\d{2}-\d{2}/);
-    if (d)
-        current = d[0];
-    if (current !== date)
-        continue;
-    const gameCell = cells.findIndex(c => /\s-\s/.test(signageText(c)) && !/Game\/Events/.test(c));
-    if (gameCell < 0)
-        continue;
-    const teams = signageText(cells[gameCell]).split(/\s+-\s+/);
-    if (teams.length !== 2)
-        continue;
-    const time = signageText(cells[gameCell - 1]).match(/\d{2}:\d{2}/)?.[0] || '';
-    const score = signageText(cells[gameCell + 1]).match(/^\d+\s*-\s*\d+$/)?.[0] || null;
-    games.push({ home: teams[0], away: teams[1], time, venue: signageText(cells.at(-1)), score, status: score ? 'Resultat' : 'Matchstart', detail: '' });
-} return games; }
+    if (cells.length < 3) continue;
+
+    const texts = cells.map(signageText);
+    const dateCell = texts.find(text => /\d{4}-\d{2}-\d{2}/.test(text));
+    const parsedDate = dateCell?.match(/\d{4}-\d{2}-\d{2}/)?.[0];
+    if (parsedDate) current = parsedDate;
+    if (current !== date) continue;
+
+    const gameCell = texts.findIndex(text => /\s[-–]\s/.test(text));
+    if (gameCell < 0) continue;
+
+    const teams = texts[gameCell].split(/\s+[-–]\s+/);
+    if (teams.length !== 2 || !teams[0] || !teams[1]) continue;
+
+    const beforeGame = texts.slice(0, gameCell).join(' ');
+    const time = beforeGame.match(/\b\d{2}:\d{2}\b/)?.[0] || '';
+    const afterGame = texts.slice(gameCell + 1);
+    const score = afterGame
+      .map(text => text.match(/^\d{1,2}\s*[-–]\s*\d{1,2}$/)?.[0] || null)
+      .find(Boolean) || null;
+    const venue = [...afterGame].reverse().find(text =>
+      text && !/^\d{1,2}\s*[-–]\s*\d{1,2}$/.test(text) &&
+      !/^\(.*\)$/.test(text) && !/^\d+$/.test(text)
+    ) || '';
+
+    games.push({
+      home: teams[0],
+      away: teams[1],
+      time,
+      venue,
+      score,
+      status: score ? 'Resultat' : 'Matchstart',
+      detail: '',
+    });
+  }
+
+  return games;
+}
 function blockAt(s, start) { let depth = 0; for (const m of s.slice(start).matchAll(/<\/?div\b[^>]*>/g)) {
     depth += m[0].startsWith('</') ? -1 : 1;
     if (depth === 0)
