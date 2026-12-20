@@ -1821,10 +1821,151 @@
       "venue": "CYLOQ Annex",
       "matchNumber": "95777009",
       "competition": "U18 Herr Allettan Östra Fortsättning",
-      "gameId": null,
-      "lineup": null,
-      "checkedAt": null,
-      "status": "unpublished",
+      "gameId": "1203746",
+      "lineup": {
+        "schemaVersion": 2,
+        "lines": {
+          "1": {
+            "defenders": [
+              {
+                "number": "17",
+                "lastName": "Sjöström",
+                "firstName": "Levi"
+              },
+              {
+                "number": "24",
+                "lastName": "Srobar",
+                "firstName": "Peter"
+              }
+            ],
+            "forwards": [
+              {
+                "number": "7",
+                "lastName": "Fennrup",
+                "firstName": "Edvin"
+              },
+              {
+                "number": "28",
+                "lastName": "Sandberg",
+                "firstName": "Bruno"
+              },
+              {
+                "number": "20",
+                "lastName": "Dahlberg",
+                "firstName": "Hugo"
+              }
+            ]
+          },
+          "2": {
+            "defenders": [
+              {
+                "number": "29",
+                "lastName": "Johansson",
+                "firstName": "Julian"
+              },
+              {
+                "number": "6",
+                "lastName": "Jäderlund",
+                "firstName": "Nils"
+              }
+            ],
+            "forwards": [
+              {
+                "number": "10",
+                "lastName": "Persson",
+                "firstName": "Anton"
+              },
+              {
+                "number": "11",
+                "lastName": "Lindqvist",
+                "firstName": "Noah"
+              },
+              {
+                "number": "18",
+                "lastName": "Ronquist",
+                "firstName": "Caspian"
+              }
+            ]
+          },
+          "3": {
+            "defenders": [
+              {
+                "number": "4",
+                "lastName": "Wilander",
+                "firstName": "Dexter"
+              },
+              {
+                "number": "26",
+                "lastName": "Brännkärr",
+                "firstName": "Oscar"
+              }
+            ],
+            "forwards": [
+              {
+                "number": "27",
+                "lastName": "Thulin",
+                "firstName": "Erik"
+              },
+              {
+                "number": "23",
+                "lastName": "Paulsson",
+                "firstName": "Loui"
+              },
+              {
+                "number": "16",
+                "lastName": "Clerkestam",
+                "firstName": "Axel"
+              }
+            ]
+          },
+          "4": {
+            "defenders": [
+              {
+                "number": "25",
+                "lastName": "Öhman",
+                "firstName": "Albert"
+              }
+            ],
+            "forwards": [
+              {
+                "number": "5",
+                "lastName": "Porshage",
+                "firstName": "Elvin"
+              },
+              {
+                "number": "13",
+                "lastName": "Augustsson",
+                "firstName": "Ville"
+              },
+              {
+                "number": "19",
+                "lastName": "Viachorka",
+                "firstName": "Aliaksandr"
+              }
+            ]
+          }
+        },
+        "goalies": [
+          {
+            "number": "35",
+            "lastName": "Segerbrant",
+            "firstName": "Theo"
+          },
+          {
+            "number": "1",
+            "lastName": "Kurrti",
+            "firstName": "Elja"
+          }
+        ],
+        "extras": [],
+        "coaches": {
+          "head": "Claes Lundén",
+          "assistant": "Jan Lindekrans"
+        },
+        "source": "https://stats.swehockey.se/Game/LineUps/1203746"
+      },
+      "checkedAt": "2026-12-20T14:30:27+01:00",
+      "status": "published",
       "lineupChecks": {}
     },
     {
@@ -2079,8 +2220,8 @@
     "live": "https://sollentuna-hockey-live.gunnar-127.workers.dev/live?match=",
     "check": "https://sollentuna-hockey-live.gunnar-127.workers.dev/check",
     "knownIds": {
-      "95097052": "1121968",
       "1194774": "1194774",
+      "95097052": "1121968",
       "97032108": "1111222"
     }
   },
