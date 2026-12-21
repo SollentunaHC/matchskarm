@@ -1,12 +1,12 @@
 {
   "team": "Sollentuna HC",
-  "competition": "U18H Allettan Östra",
+  "competition": "U18 Herr Allettan Östra Fortsättning",
   "season": "2026–2027",
-  "scheduleUrl": "https://stats.swehockey.se/ScheduleAndResults/Schedule/21274",
+  "scheduleUrl": "https://stats.swehockey.se/ScheduleAndResults/Schedule/22542",
   "csvUrl": "https://raw.githubusercontent.com/SollentunaHC/matchskarm/main/Spelschema_2627.csv",
   "configurationSource": "https://raw.githubusercontent.com/SollentunaHC/matchskarm/main/nyindex_tizen.html",
   "workerUrl": "https://sollentuna-hockey-live.gunnar-127.workers.dev/live?match=",
-  "scheduleCheckedAt": "2026-12-20T02:00:24.249372+01:00",
+  "scheduleCheckedAt": "2026-12-21T02:00:24.714785+01:00",
   "games": [
     {
       "date": "2026-09-27",
@@ -2220,10 +2220,10 @@
     "live": "https://sollentuna-hockey-live.gunnar-127.workers.dev/live?match=",
     "check": "https://sollentuna-hockey-live.gunnar-127.workers.dev/check",
     "knownIds": {
-      "1194774": "1194774",
       "95097052": "1121968",
+      "1194774": "1194774",
       "97032108": "1111222"
     }
   },
-  "scheduleDailyCheckedAt": "2026-12-20T02:00:24.249372+01:00"
+  "scheduleDailyCheckedAt": "2026-12-21T02:00:24.714785+01:00"
 }
