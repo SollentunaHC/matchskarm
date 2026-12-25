@@ -4,7 +4,23 @@
 
 
 .player,.goalie{border:0;border-radius:0;padding:0;background:transparent;color:#fff;font-family:inherit}.player:hover,.goalie:hover{background:#ffffff10}.screen header{grid-row:1}.screen footer{grid-row:4}.presentation{display:none;grid-row:2/4;grid-column:1;min-height:0;background:linear-gradient(135deg,#173d5f,#0b2644);border-top:5px solid #e52a40;padding:32px 44px;gap:55px;grid-template-columns:440px minmax(0,1fr);align-items:center}.screen.info-mode .lines,.screen.info-mode .bottom{display:none}.screen.info-mode .presentation{display:grid}.profile-photo{display:block;width:440px;max-width:100%;height:440px;object-fit:contain}.profile-number{font-size:86px;font-weight:900;color:#fff;text-align:center;line-height:1}.profile-counter{font-size:22px;color:#bdd4e9;text-align:center;margin-top:15px}.profile-name{font-size:66px;line-height:1.1;font-weight:900;margin:0 0 24px;color:#fff}.profile-bio{display:grid;gap:15px;font-size:28px;line-height:1.35}.profile-bio .label{display:block;font-size:21px;color:#b7d0e7;margin-bottom:3px}.profile-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.profile-stat{background:#071d39;padding:15px 20px;border-bottom:4px solid #e52a40;text-align:center}.profile-stat-label{font-size:22px;color:#c6dbec}.profile-stat-value{font-size:65px;line-height:1.15;font-weight:900;margin-top:8px}.profile-note{font-size:21px;color:#c6dbec;margin-top:19px;line-height:1.3}.profile-note a{color:#c6dbec}.profile-controls{display:flex;gap:7px}.profile-controls[hidden]{display:none}
-</style><style>.signature{position:absolute;right:40px;bottom:12px;font-size:16px;line-height:1.2;color:inherit;opacity:.7;white-space:nowrap;pointer-events:none}</style></head>
+</style><style>.signature{position:absolute;right:40px;bottom:12px;font-size:16px;line-height:1.2;color:inherit;opacity:.7;white-space:nowrap;pointer-events:none}</style>
+<style id="portrait-layout">
+.portrait-mode .screen{width:1080px;height:1920px;padding:38px;grid-template-rows:240px minmax(0,1fr)0px 44px;gap:20px}
+.portrait-mode .header{flex-direction:column;align-items:flex-start;justify-content:center;gap:16px}
+.portrait-mode .header h1{font-size:57px;margin:10px 0}.portrait-mode .kicker{font-size:22px;letter-spacing:2px}.portrait-mode .club{display:none}
+.portrait-mode .match{text-align:left;max-width:100%;width:100%}.portrait-mode .match-name{font-size:34px}.portrait-mode .match-meta{font-size:25px;margin-top:8px}
+.portrait-mode .presentation{grid-template-columns:minmax(0,1fr);grid-template-rows:610px minmax(0,1fr);align-items:start;padding:28px 36px;gap:24px}
+.portrait-mode .presentation>div{min-width:0}
+.portrait-mode .profile-photo{width:100%;max-width:100%;height:470px;margin:auto;object-fit:contain}
+.portrait-mode .profile-number{font-size:88px;margin-top:10px}.portrait-mode .profile-counter{font-size:22px;margin-top:12px}
+.portrait-mode .profile-name{font-size:60px;text-align:center;line-height:1.08;margin:0 0 28px;overflow-wrap:anywhere}
+.portrait-mode .profile-bio{font-size:29px;gap:18px}.portrait-mode .profile-bio .label{font-size:22px}
+.portrait-mode .profile-stats{gap:14px;margin-top:28px}.portrait-mode .profile-stat{padding:18px 8px}.portrait-mode .profile-stat-value{font-size:66px}.portrait-mode .profile-stat-label{font-size:21px}
+.portrait-mode .profile-note{font-size:21px}
+.portrait-mode footer{font-size:17px;gap:12px}.portrait-mode .update{font-size:16px}
+.portrait-mode .signature{right:38px;bottom:10px;font-size:16px}
+</style></head>
 <body>
 <nav class="toolbar" aria-label="Välj spelare"><label>Spelare <select id="player-select"><option>Hämtar spelare…</option></select></label><button id="prev" type="button">← Föregående</button><button id="next" type="button">Nästa →</button><button id="fullscreen" type="button">Helskärm</button><span class="note">Hela A-lagets trupp · byte var 4:e sekund</span></nav>
 <main class="viewport" aria-label="Hela spelartruppen på liggande skärm"><div class="frame"><div class="screen info-mode">
@@ -18,6 +34,8 @@
 var params=new URLSearchParams(location.search),local=location.hostname==='localhost'||location.hostname==='127.0.0.1';
 var base=local?'./':'https://raw.githubusercontent.com/SollentunaHC/matchskarm/main/';
 var dragon=new URL('drake.png',location.href).href,players=[],photos={},profileIndex=0,busy=false;
+var portraitMode=params.get('portrait')==='1';
+if(portraitMode){document.body.classList.add('portrait-mode');document.querySelector('.viewport').setAttribute('aria-label','Hela spelartruppen på stående skärm')}
 if(params.get('kiosk')==='1')document.body.classList.add('kiosk');
 function byId(id){return document.getElementById(id)}
 function el(tag,cls,value){var node=document.createElement(tag);if(cls)node.className=cls;if(value!==undefined)node.textContent=value;return node}
@@ -25,8 +43,8 @@ function clear(id){var node=byId(id);while(node.firstChild)node.removeChild(node
 function display(value){return value===null||value===undefined||value===''?'—':String(value)}
 function key(name){return name.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9\s]/g,'').replace(/\s+/g,' ').trim()}
 function message(value){byId('status').textContent=value;byId('status').classList.toggle('show',Boolean(value))}
-function size(){var box=document.querySelector('.viewport'),scale=Math.min(box.clientWidth/1920,box.clientHeight/1080);document.querySelector('.frame').style.width=1920*scale+'px';document.querySelector('.frame').style.height=1080*scale+'px';document.querySelector('.screen').style.transform='scale('+scale+')'}
-function photo(player){var image=el('img','profile-photo');image.alt='';image.src=player.number?new URL(photos[player.number]||'laguppstallning/spelarfoton/'+player.number+'.jpg',location.href).href:dragon;image.onerror=function(){image.onerror=null;image.src=dragon};return image}
+function size(){var box=document.querySelector('.viewport'),w=portraitMode?1080:1920,h=portraitMode?1920:1080,scale=Math.min(box.clientWidth/w,box.clientHeight/h);document.querySelector('.frame').style.width=w*scale+'px';document.querySelector('.frame').style.height=h*scale+'px';document.querySelector('.screen').style.transform='scale('+scale+')'}
+function photo(player){var image=el('img','profile-photo');image.alt='';var path=photos[key(player.name)];image.onerror=function(){image.onerror=null;image.src=dragon};image.src=path?new URL(path,location.href).href:dragon;return image}
 function render(){
 var panel=clear('presentation');
 if(!players.length){panel.appendChild(el('h2','profile-name','Väntar på spelaruppgifter'));size();return}
@@ -34,7 +52,7 @@ profileIndex=((profileIndex%players.length)+players.length)%players.length;var p
 var side=el('div');side.appendChild(photo(player));side.appendChild(el('div','profile-number',player.number?'#'+player.number:'—'));side.appendChild(el('div','profile-counter','Spelare '+(profileIndex+1)+' av '+players.length));panel.appendChild(side);
 var detail=el('div');detail.appendChild(el('h2','profile-name',player.name));var bio=el('div','profile-bio');
 [['Födelseår',player.birthYear],['Moderförening',player.youthTeam],['Spelade 2025–2026',player.previousTeams&&player.previousTeams.length?player.previousTeams.join(' · '):null]].forEach(function(pair){var group=el('div');group.appendChild(el('span','label',pair[0]));group.appendChild(el('span',null,display(pair[1])));bio.appendChild(group)});detail.appendChild(bio);
-var stats=el('div','profile-stats');[['Matcher · GP','GP'],['Mål · G','G'],['Assist · A','A'],['Poäng · TP','TP']].forEach(function(pair){var item=el('div','profile-stat');item.appendChild(el('div','profile-stat-label',pair[0]));item.appendChild(el('div','profile-stat-value',display(player.stats&&player.stats[pair[1]])));stats.appendChild(item)});detail.appendChild(stats);detail.appendChild(el('div','profile-note','Sollentuna HC · Hockeyettan · 2026–2027'));panel.appendChild(detail);byId('player-select').value=String(profileIndex);size();
+var goalie=/^(G|GK|GOALIE)$/i.test(player.position||'')||Boolean(player.goalieStats);var values=goalie?player.goalieStats:player.stats;var labels=goalie?[['Matcher · GP','GP'],['Räddningar · %','SVP'],['Insläppta · GAA','GAA'],['Nollor · SO','SO']]:[['Matcher · GP','GP'],['Mål · G','G'],['Assist · A','A'],['Poäng · TP','TP']];var stats=el('div','profile-stats');labels.forEach(function(pair){var item=el('div','profile-stat');item.appendChild(el('div','profile-stat-label',pair[0]));item.appendChild(el('div','profile-stat-value',(values&&values[pair[1]]!==null&&values[pair[1]]!==undefined?((pair[1]==='SVP'||pair[1]==='GAA')?Number(values[pair[1]]).toFixed(2).replace('.',','):display(values[pair[1]])):'—')));stats.appendChild(item)});detail.appendChild(stats);detail.appendChild(el('div','profile-note','Sollentuna HC · Hockeyettan · 2026–2027'));panel.appendChild(detail);byId('player-select').value=String(profileIndex);size();
 }
 function options(){var select=clear('player-select');players.forEach(function(player,index){var option=el('option',null,(player.number?'#'+player.number+' · ':'')+player.name);option.value=String(index);select.appendChild(option)})}
 async function json(path){var response=await fetch(base+path+'?v='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('HTTP '+response.status);return response.json()}
@@ -52,6 +70,6 @@ byId('updated').textContent=info&&info.updatedAt?'Statistik uppdaterad '+new Int
 byId('player-select').addEventListener('change',function(){profileIndex=Number(this.value);render()});byId('prev').addEventListener('click',function(){profileIndex--;render()});byId('next').addEventListener('click',function(){profileIndex++;render()});
 byId('fullscreen').addEventListener('click',function(){if(!document.fullscreenElement&&document.documentElement.requestFullscreen)document.documentElement.requestFullscreen();else if(document.exitFullscreen)document.exitFullscreen()});
 window.addEventListener('resize',size);document.addEventListener('fullscreenchange',size);render();load();setInterval(load,120000);setInterval(function(){profileIndex++;render()},4000);
-json('laguppstallning/spelarfoton.json').then(function(map){photos=map;render()}).catch(function(){});
+json('Spelarfoton/spelarfoton.json').then(function(map){photos=map;render()}).catch(function(){});
 })();
 </script></body></html>
